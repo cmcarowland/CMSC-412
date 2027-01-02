@@ -3,8 +3,8 @@
  * CMSC 412 Homework 3
  * Spring 2027
  * Homework 3: Threads in Java.
- *
  */
+
 class Hw3 {
     private static final int RANGE_START = 100_000;
     private static final int RANGE_END = 999_999;
