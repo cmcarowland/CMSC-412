@@ -56,4 +56,14 @@ Requires Maven, which downloads JUnit on the first run:
 make test
 ```
 
-The tests check individual numbers, compare the full results against a separate brute-force search, and verify each thread's output.
+The tests are grouped by grading area:
+
+| Group | What it checks |
+|---|---|
+| Functionality | Compiles without warnings, uses one worker class for two threads, and finds every Vampire number |
+| Synchronization | The workers run in parallel, and the main thread joins both before printing the total |
+| ErrorChecking | An interrupted main thread is reported |
+| Output | The worker counts and the total are exact and in the right order |
+| Submission | `hw3.java` and a screenshot such as `hw3.png` are in place |
+
+`screenshotIsIncluded` fails until the screenshot is saved in the `HW3` folder.
