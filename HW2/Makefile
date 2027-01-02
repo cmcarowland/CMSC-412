@@ -1,3 +1,8 @@
+# Raymond Rowland
+# CMSC 412
+# Spring 2027
+# Homework 2: Forking processes in C.
+
 .PHONY: build tree test clean
 
 build:
