@@ -47,3 +47,13 @@ java -cp build Hw3
 ```
 
 Run `make clean` to remove the build output.
+
+## Tests
+
+Requires Maven, which downloads JUnit on the first run:
+
+```sh
+make test
+```
+
+The tests check individual numbers, compare the full results against a separate brute-force search, and verify each thread's output.
