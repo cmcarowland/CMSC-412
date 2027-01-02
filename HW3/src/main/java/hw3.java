@@ -1,11 +1,9 @@
 /**
+ * Raymond Rowland
+ * CMSC 412 Homework 3
+ * Spring 2024
  * Homework 3: Threads in Java.
  *
- * <p>Finds every Vampire number in [100000, 999999] using two worker threads:
- * the first checks the even numbers and the second checks the odd numbers.
- *
- * <p>The class is not public because the assignment requires the file name
- * hw3.java, and a public class must have the same name as its file.
  */
 class Hw3 {
     private static final int RANGE_START = 100_000;

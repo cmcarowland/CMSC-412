@@ -1,3 +1,11 @@
+/**
+ * Raymond Rowland
+ * CMSC 412 Homework 3 Tests
+ * Spring 2024
+ * Homework 3: Threads in Java.
+ *
+ */
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
