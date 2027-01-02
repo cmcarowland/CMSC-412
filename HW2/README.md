@@ -46,3 +46,29 @@ make build
 ```
 
 Run `make clean` to remove the build output.
+
+## Tests
+
+The tests use [GoogleTest](https://github.com/google/googletest). Install it once (Ubuntu/Debian):
+
+```sh
+sudo apt update && sudo apt install libgtest-dev
+```
+
+Then, from the `HW2` folder:
+
+```sh
+make test
+```
+
+The tests are grouped by grading area:
+
+| Group | What it checks |
+|---|---|
+| Functionality | Compiles without warnings and creates exactly the right processes |
+| Synchronization | Every process waits for its own children before printing |
+| ErrorChecking | Each failed `fork()` or `wait()` is reported |
+| Output | All five messages are exact and show the real pids |
+| Submission | `hw2.c` and a screenshot such as `hw2.png` are in place |
+
+`ScreenshotIsIncluded` fails until the screenshot is saved in the `HW2` folder. `tests/spy.c` is a helper that records the program's `fork()` and `wait()` calls and can make them fail.
